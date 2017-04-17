@@ -10,6 +10,6 @@ Lépesek:
 *   - sudo apt-get install -y gtk-sharp2
 *   - nuget restore EmailValidation.sln
 
-- Megjegyzés: Az első verzióból figyelmetlenség miatt kimaradt az instal: és az azt követő sorok ezért történt kétszer push-olás.
+- Megjegyzés: Az első verzióból figyelmetlenség miatt kimaradt az install: és az azt követő sorok ezért történt kétszer push-olás.
 - Ezután a git add -A parancsal hozzáadtuk a fájlt, majd a git commit -m és a git push origin master segítségével szinkronizáltunk.
 - Ekkor a Travis CI automatikusan elindított egy buildet, melynek az eredménye megtekinthető ezen az linken: https://travis-ci.org/Flezy/EmailValidation/builds/222871392
