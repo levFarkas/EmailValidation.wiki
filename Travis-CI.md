@@ -5,9 +5,13 @@ Lépesek:
 - Létrehoztunk egy .travis.yml fájlt, amibe a következő sorokat írtuk:
 
 `* language: csharp`
+
 `* solution: EmailValidation.sln`
+
 `* install:`
+
 `*   - sudo apt-get install -y gtk-sharp2`
+
 `*   - nuget restore EmailValidation.sln`
 
 - Megjegyzés: Az első verzióból figyelmetlenség miatt kimaradt az install: és az azt követő sorok ezért történt kétszer push-olás.
