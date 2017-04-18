@@ -4,15 +4,15 @@ Lépesek:
 - Ezután engedélyeztük a travis szolgáltatást a github projekten.
 - Létrehoztunk egy .travis.yml fájlt, amibe a következő sorokat írtuk:
 
-`* language: csharp`
+`language: csharp`
 
-`* solution: EmailValidation.sln`
+`solution: EmailValidation.sln`
 
-`* install:`
+`install:`
 
-`*   - sudo apt-get install -y gtk-sharp2`
+`- sudo apt-get install -y gtk-sharp2`
 
-`*   - nuget restore EmailValidation.sln`
+`- nuget restore EmailValidation.sln`
 
 - Megjegyzés: Az első verzióból figyelmetlenség miatt kimaradt az install: és az azt követő sorok ezért történt kétszer push-olás.
 - Ezután a git add -A parancsal hozzáadtuk a fájlt, majd a git commit -m és a git push origin master segítségével szinkronizáltunk.
