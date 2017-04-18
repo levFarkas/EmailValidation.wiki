@@ -1,5 +1,6 @@
-A feladatban a Travis CI-t üzemeltük be, ami egy push után le is fordította a projektet.
-Lépesek:
+## A feladatban a Travis CI-t üzemeltük be, ami egy push után le is fordította a projektet.
+
+### Lépesek:
 - Először klónoztuk a fork-olt projektet, hogy a lokális gépen tudjunk vele dolgozni.
 - Ezután engedélyeztük a travis szolgáltatást a github projekten.
 - Létrehoztunk egy .travis.yml fájlt, amibe a következő sorokat írtuk:
