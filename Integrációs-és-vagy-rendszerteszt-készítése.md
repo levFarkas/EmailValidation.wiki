@@ -12,3 +12,4 @@ Említettük, hogy bemenetként egy string-et vár, melyet kitölthetünk a Test
 Ha a Validate gombot használjuk, akkor az általunk megadott email-re meghívja az EmailValidation.dll megfelelő függvényeit és kijelzi az eredményt.
 Pár példa futás közben:
 
+![](file:///C:/Users/User/Desktop/testone.PNG)
