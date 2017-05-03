@@ -10,3 +10,5 @@ Integrációs tesztelés érdekében létrehoztunk egy új WPF alkalmazást a so
 
 Említettük, hogy bemenetként egy string-et vár, melyet kitölthetünk a TestWhitRandom gombbal is mely egy random string-get ad (5 előre megadott string közül választ egyet véletlenszerűen) és meghívja az EmailValidation.dll megfelelő függvényeit majd kijelzi az eredményt. 
 Ha a Validate gombot használjuk, akkor az általunk megadott email-re meghívja az EmailValidation.dll megfelelő függvényeit és kijelzi az eredményt.
+Pár példa futás közben:
+![](CUsersUserDesktop\testone.PNG)
