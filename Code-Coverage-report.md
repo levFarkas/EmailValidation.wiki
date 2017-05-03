@@ -24,4 +24,5 @@ A batch file lefuttatása során megkaptuk az OpenCover által generált xml-t (
 `Alternative Visited Classes 7 of 21 (33.33)`
 `Alternative Visited Methods 47 of 151 (31.13)`
 
-A ReportGenerator által kapott eredményeket a MetricResults/index.html-ben láthatjuk
+A ReportGenerator által kapott eredményeket a MetricResults/index.html-ben láthatjuk:
+https://github.com/Flezy/EmailValidation/blob/master/MetricResults/index.htm
