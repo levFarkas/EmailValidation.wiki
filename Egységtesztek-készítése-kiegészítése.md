@@ -1,6 +1,7 @@
-# Kódlefedettség mérése Opencover-rel 
+## Kódlefedettség mérése Opencover-rel 
 GenerateMetricResult.bat futtatásával legenerált MetricResult/index.html fájlból látható (A forrást build-elni szükséges), mely kódrészek nincs lefedve teszttel. Ennek javítása érdekében a következő tesztekkel írtuk.
 
+## Tesztek
 TestWithoutAllowingDecline(): ToplevelDomain tiltás beállítás mellett ellenőrizzük, hogy amennyiben nincs . a @ utáni emailrészletben (pl lorem@ipsum ) az email invalid lesz e.
 
 TestWithoutAllowingAcceptance(): TopLevelDomain tiltása mellett vizsgáljuk, hogy amennyiben van . a @ utáni emailrészletben  ( lorem@ipsum.com ) a validálás true értékkel tér vissza.
