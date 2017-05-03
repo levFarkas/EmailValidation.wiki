@@ -4,7 +4,7 @@ GenerateMetricResult.bat futtatásával legenerált MetricResult/index.html fáj
 ## Tesztek
 * TestWithoutAllowingDecline(): ToplevelDomain tiltás beállítás mellett ellenőrizzük, hogy amennyiben nincs . a @ utáni emailrészletben (pl lorem@ipsum ) az email invalid lesz e.
 
-* TestWithoutAllowingAcceptance(): TopLevelDomain tiltása mellett vizsgáljuk, hogy amennyiben van . a @ utáni emailrészletben  ( lorem@ipsum.com ) a validálás true értékkel tér vissza.
+* TestWithoutAllowingAcceptance(): TopLevelDomain tiltása mellett vizsgáljuk, hogy amennyiben van . a @ utáni emailrészletben  ( lorem@ipsum.com ) a validálás true értékkel tér e vissza.
 
 * TestInValidateInternational(): International email cím tiltása mellett validálunk egy international email címet és várjuk, hogy a validálás false eredménnyel térjen vissza.
 
