@@ -26,3 +26,4 @@ A batch file lefuttatása során megkaptuk az OpenCover által generált xml-t (
 
 A ReportGenerator által kapott eredményeket a MetricResults/index.html-ben láthatjuk:
 https://github.com/Flezy/EmailValidation/blob/master/MetricResults/index.htm
+Képeket az issue-kban lévő commentekben ( unit tesztek bővítése és kódlefedettség vizsgálatban) találhatóak.
